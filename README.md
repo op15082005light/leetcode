@@ -13,6 +13,7 @@
 | [0018-4sum](https://github.com/op15082005light/leetcode/tree/master/0018-4sum) |
 | [0033-search-in-rotated-sorted-array](https://github.com/op15082005light/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/op15082005light/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/op15082005light/leetcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/op15082005light/leetcode/tree/master/0057-insert-interval) |
 | [0075-sort-colors](https://github.com/op15082005light/leetcode/tree/master/0075-sort-colors) |
@@ -346,6 +347,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 | [0113-path-sum-ii](https://github.com/op15082005light/leetcode/tree/master/0113-path-sum-ii) |
 | [0257-binary-tree-paths](https://github.com/op15082005light/leetcode/tree/master/0257-binary-tree-paths) |
 ## DP on Trees
@@ -390,4 +392,8 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
