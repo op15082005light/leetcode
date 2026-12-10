@@ -1,51 +1,63 @@
 class Solution {
 public:
-    void res(int i, int n, vector<vector<string>>& ans,
-             vector<string>& temp,
-             vector<int>& col,
-             vector<int>& leftDiagonal,
-             vector<int>& rightDiagonal) {
 
-        if(i == n) {
+    vector<vector<bool>> change(vector<vector<bool>> cheak, int a, int b, int n) {    
+        for(int i = 0; i < n; i++) {
+            cheak[i][b] = 0;
+        }     
+        for(int i = 0; i < n; i++) {
+            cheak[a][i] = 0;
+        }
+        int i = a, j = b;
+        while(i < n && j < n) {
+            cheak[i][j] = 0;
+            i++;
+            j++;
+        }
+        i = a;
+        j = b;
+        while(i < n && j >= 0) {
+            cheak[i][j] = 0;
+            i++;
+            j--;
+        }return cheak;
+    }
+
+
+    void res(int i, vector<vector<string>>& ans, vector<vector<bool>> cheak, int n,vector<string> temp, string row,int a ,int b) {
+
+        if(i >= n) {
             ans.push_back(temp);
             return;
         }
-
+        if(a!=-1&& b!=-1)
+        cheak=change(cheak,a,b,n);
         for(int j = 0; j < n; j++) {
+            if(cheak[i][j] == 1) {
+                row[j] = 'Q';
+                temp.push_back(row);
 
-            if(col[j] == 0 &&
-               leftDiagonal[i + j] == 0 &&
-               rightDiagonal[i - j + n - 1] == 0) {
+                //change(cheak, i, j, n);
 
-                temp[i][j] = 'Q';
+                res(i + 1, ans, cheak, n, temp, string(n, '.'),i,j);
 
-                col[j] = 1;
-                leftDiagonal[i + j] = 1;
-                rightDiagonal[i - j + n - 1] = 1;
-
-                res(i + 1, n, ans, temp,
-                    col, leftDiagonal, rightDiagonal);
-
-                temp[i][j] = '.';
-
-                col[j] = 0;
-                leftDiagonal[i + j] = 0;
-                rightDiagonal[i - j + n - 1] = 0;
+                row[j] = '.';
+                temp.pop_back();
+               
             }
         }
     }
 
     vector<vector<string>> solveNQueens(int n) {
 
+        vector<vector<bool>> cheak(n, vector<bool>(n, true));
         vector<vector<string>> ans;
 
-        vector<string> temp(n, string(n, '.'));
+        vector<string> temp;
 
-        vector<int> col(n, 0);
-        vector<int> leftDiagonal(2*n - 1, 0);
-        vector<int> rightDiagonal(2*n - 1, 0);
+        string row(n, '.');
 
-        res(0, n, ans, temp, col, leftDiagonal, rightDiagonal);
+        res(0, ans, cheak, n, temp, row,-1,-1);
 
         return ans;
     }
