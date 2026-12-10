@@ -14,6 +14,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/op15082005light/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/op15082005light/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0036-valid-sudoku](https://github.com/op15082005light/leetcode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/op15082005light/leetcode/tree/master/0053-maximum-subarray) |
 | [0057-insert-interval](https://github.com/op15082005light/leetcode/tree/master/0057-insert-interval) |
@@ -48,6 +49,7 @@
 | [0001-two-sum](https://github.com/op15082005light/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/op15082005light/leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/op15082005light/leetcode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/op15082005light/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0142-linked-list-cycle-ii](https://github.com/op15082005light/leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/op15082005light/leetcode/tree/master/0169-majority-element) |
@@ -222,6 +224,7 @@
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/op15082005light/leetcode/tree/master/0036-valid-sudoku) |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0240-search-a-2d-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Tree
 |  |
@@ -359,6 +362,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/op15082005light/leetcode/tree/master/0052-n-queens-ii) |
 | [0113-path-sum-ii](https://github.com/op15082005light/leetcode/tree/master/0113-path-sum-ii) |
@@ -408,6 +412,11 @@
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/op15082005light/leetcode/tree/master/0051-n-queens) |
 | [0052-n-queens-ii](https://github.com/op15082005light/leetcode/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
