@@ -11,7 +11,7 @@ public:
                 ans.push_back(e+1);
                 return ans;
             
-         }   if(nums[s]+nums[e]>target){
+         }   else if(nums[s]+nums[e]>target){
          e--;
          }else{
             s++;
