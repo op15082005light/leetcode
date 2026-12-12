@@ -41,6 +41,7 @@
 | [0704-binary-search](https://github.com/op15082005light/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/op15082005light/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/op15082005light/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
@@ -159,6 +160,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/op15082005light/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/op15082005light/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/op15082005light/leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
 ## Divide and Conquer
 |  |
@@ -234,6 +236,7 @@
 | [0036-valid-sudoku](https://github.com/op15082005light/leetcode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/op15082005light/leetcode/tree/master/0037-sudoku-solver) |
 | [0240-search-a-2d-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 ## Tree
