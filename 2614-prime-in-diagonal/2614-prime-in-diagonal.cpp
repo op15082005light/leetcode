@@ -12,11 +12,10 @@ return true;
         int ans=0;
         for(int i=0;i<nums.size();i++){
             for(int j=0;j<nums[0].size();j++){
-            if(i==j || i+j==nums.size()-1){
-                if(prime(nums[i][j])){
+            if((i==j || i+j==nums.size()-1) && prime(nums[i][j])){
                     ans=(ans<nums[i][j])?nums[i][j]:ans;
                 }
-            }}
+            }
         }return ans;
     }
 };
