@@ -41,6 +41,7 @@
 | [0442-find-all-duplicates-in-an-array](https://github.com/op15082005light/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/op15082005light/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/op15082005light/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
+| [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
 | [0704-binary-search](https://github.com/op15082005light/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/op15082005light/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
@@ -244,6 +245,7 @@
 | [0059-spiral-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0073-set-matrix-zeroes](https://github.com/op15082005light/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
@@ -380,6 +382,7 @@
 | [0054-spiral-matrix](https://github.com/op15082005light/leetcode/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
+| [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/op15082005light/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/op15082005light/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Backtracking
