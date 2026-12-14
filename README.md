@@ -47,6 +47,7 @@
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/op15082005light/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/op15082005light/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
@@ -247,6 +248,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/op15082005light/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 ## Tree
@@ -376,6 +378,7 @@
 | [0152-maximum-product-subarray](https://github.com/op15082005light/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/op15082005light/leetcode/tree/master/0198-house-robber) |
 | [0337-house-robber-iii](https://github.com/op15082005light/leetcode/tree/master/0337-house-robber-iii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/op15082005light/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Simulation
 |  |
 | ------- |
