@@ -48,6 +48,7 @@
 | [1089-duplicate-zeros](https://github.com/op15082005light/leetcode/tree/master/1089-duplicate-zeros) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1992-find-all-groups-of-farmland](https://github.com/op15082005light/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/op15082005light/leetcode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/op15082005light/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
@@ -85,6 +86,7 @@
 | [0836-rectangle-overlap](https://github.com/op15082005light/leetcode/tree/master/0836-rectangle-overlap) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/op15082005light/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/op15082005light/leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/op15082005light/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -221,6 +223,7 @@
 | [0025-reverse-nodes-in-k-group](https://github.com/op15082005light/leetcode/tree/master/0025-reverse-nodes-in-k-group) |
 | [0203-remove-linked-list-elements](https://github.com/op15082005light/leetcode/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/op15082005light/leetcode/tree/master/0206-reverse-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Greedy
 |  |
 | ------- |
@@ -397,6 +400,7 @@
 | [0059-spiral-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
 | [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/op15082005light/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/op15082005light/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Backtracking
@@ -474,6 +478,7 @@
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/op15082005light/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Design
 |  |
 | ------- |
