@@ -48,6 +48,7 @@
 | [1089-duplicate-zeros](https://github.com/op15082005light/leetcode/tree/master/1089-duplicate-zeros) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1992-find-all-groups-of-farmland](https://github.com/op15082005light/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2073-time-needed-to-buy-tickets](https://github.com/op15082005light/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
@@ -219,6 +220,7 @@
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/op15082005light/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1669-merge-in-between-linked-lists](https://github.com/op15082005light/leetcode/tree/master/1669-merge-in-between-linked-lists) |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/op15082005light/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/op15082005light/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/op15082005light/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -488,6 +490,7 @@
 | [0232-implement-queue-using-stacks](https://github.com/op15082005light/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/op15082005light/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/op15082005light/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
@@ -497,10 +500,16 @@
 | [0225-implement-stack-using-queues](https://github.com/op15082005light/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/op15082005light/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Data Stream
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 <!---LeetCode Topics End-->
