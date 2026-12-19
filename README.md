@@ -77,6 +77,7 @@
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/op15082005light/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Math
 |  |
 | ------- |
@@ -489,14 +490,17 @@
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/op15082005light/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Design
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/op15082005light/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/op15082005light/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Data Stream
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/op15082005light/leetcode/tree/master/0933-number-of-recent-calls) |
+| [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 <!---LeetCode Topics End-->
