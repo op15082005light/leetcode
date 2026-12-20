@@ -302,6 +302,7 @@
 | [0404-sum-of-left-leaves](https://github.com/op15082005light/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/op15082005light/leetcode/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/op15082005light/leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0543-diameter-of-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/op15082005light/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/op15082005light/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/op15082005light/leetcode/tree/master/0938-range-sum-of-bst) |
@@ -331,6 +332,7 @@
 | [0404-sum-of-left-leaves](https://github.com/op15082005light/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/op15082005light/leetcode/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/op15082005light/leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0543-diameter-of-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/op15082005light/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0938-range-sum-of-bst](https://github.com/op15082005light/leetcode/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -364,6 +366,7 @@
 | [0404-sum-of-left-leaves](https://github.com/op15082005light/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/op15082005light/leetcode/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/op15082005light/leetcode/tree/master/0513-find-bottom-left-tree-value) |
+| [0543-diameter-of-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/op15082005light/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/op15082005light/leetcode/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/op15082005light/leetcode/tree/master/0938-range-sum-of-bst) |
@@ -434,6 +437,7 @@
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/op15082005light/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0337-house-robber-iii](https://github.com/op15082005light/leetcode/tree/master/0337-house-robber-iii) |
+| [0543-diameter-of-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0543-diameter-of-binary-tree) |
 ## Counting
 |  |
 | ------- |
