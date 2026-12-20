@@ -11,31 +11,13 @@
  */
 class Solution {
 public:
-    void marge(TreeNode* root1, TreeNode* root2, TreeNode* & ans){
-        if(root1==nullptr && root2==nullptr){
-            ans=nullptr;
-        return;}
-        if(root1==nullptr){
-            ans=root2;
-            return ;
-        }
-        if(root2==nullptr){
-            ans=root1;
-            return ;
-        }
-        ans =new TreeNode(root1->val+root2->val);
-    marge(root1->left,root2->left,ans->left);
-    ans->val=root1->val+root2->val;
-    marge(root1->right,root2->right,ans->right);}
-   
     TreeNode* mergeTrees(TreeNode* root1, TreeNode* root2) {
-        TreeNode * ans= new TreeNode();
-        if(root1==nullptr && root2==NULL)return root1;
-        if(root1==nullptr)return root2;
-        if(root2==nullptr)return root1;
-
-        ans->val=root1->val+root2->val;
-    marge(root1,root2,ans);
-        return ans;
+        if(!root1 && !root2)return nullptr;
+        if(!root1   )return root2;
+        if(!root2   )return root1;
+        root1->val=root1->val+root2->val;
+        root1->left=mergeTrees(root1->left,root2->left);
+        root1->right=mergeTrees(root1->right,root2->right);
+        return root1;
     }
 };
