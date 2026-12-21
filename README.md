@@ -90,6 +90,7 @@
 | [0202-happy-number](https://github.com/op15082005light/leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0836-rectangle-overlap](https://github.com/op15082005light/leetcode/tree/master/0836-rectangle-overlap) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/op15082005light/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/op15082005light/leetcode/tree/master/1812-determine-color-of-a-chessboard-square) |
@@ -331,6 +332,7 @@
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/op15082005light/leetcode/tree/master/0257-binary-tree-paths) |
 | [0337-house-robber-iii](https://github.com/op15082005light/leetcode/tree/master/0337-house-robber-iii) |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/op15082005light/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0437-path-sum-iii](https://github.com/op15082005light/leetcode/tree/master/0437-path-sum-iii) |
 | [0513-find-bottom-left-tree-value](https://github.com/op15082005light/leetcode/tree/master/0513-find-bottom-left-tree-value) |
@@ -385,6 +387,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/op15082005light/leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/op15082005light/leetcode/tree/master/0199-binary-tree-right-side-view) |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/op15082005light/leetcode/tree/master/0404-sum-of-left-leaves) |
 | [0513-find-bottom-left-tree-value](https://github.com/op15082005light/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0617-merge-two-binary-trees](https://github.com/op15082005light/leetcode/tree/master/0617-merge-two-binary-trees) |
@@ -549,4 +552,20 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
