@@ -34,6 +34,7 @@
 | [0169-majority-element](https://github.com/op15082005light/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/op15082005light/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/op15082005light/leetcode/tree/master/0198-house-robber) |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/op15082005light/leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/op15082005light/leetcode/tree/master/0217-contains-duplicate) |
 | [0240-search-a-2d-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
@@ -87,6 +88,7 @@
 | [0013-roman-to-integer](https://github.com/op15082005light/leetcode/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/op15082005light/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/op15082005light/leetcode/tree/master/0202-happy-number) |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
 | [0836-rectangle-overlap](https://github.com/op15082005light/leetcode/tree/master/0836-rectangle-overlap) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/op15082005light/leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
@@ -475,6 +477,7 @@
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 ## Algorithm X
@@ -530,4 +533,20 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/op15082005light/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
