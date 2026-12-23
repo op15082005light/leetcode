@@ -86,6 +86,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/op15082005light/leetcode/tree/master/0013-roman-to-integer) |
+| [0062-unique-paths](https://github.com/op15082005light/leetcode/tree/master/0062-unique-paths) |
 | [0189-rotate-array](https://github.com/op15082005light/leetcode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/op15082005light/leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/op15082005light/leetcode/tree/master/0204-count-primes) |
@@ -414,6 +415,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/op15082005light/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/op15082005light/leetcode/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/op15082005light/leetcode/tree/master/0062-unique-paths) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/op15082005light/leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/op15082005light/leetcode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/op15082005light/leetcode/tree/master/0198-house-robber) |
@@ -570,4 +572,8 @@
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/op15082005light/leetcode/tree/master/0365-water-and-jug-problem) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/op15082005light/leetcode/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
