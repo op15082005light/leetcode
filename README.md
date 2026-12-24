@@ -44,6 +44,7 @@
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/op15082005light/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
 | [0641-design-circular-deque](https://github.com/op15082005light/leetcode/tree/master/0641-design-circular-deque) |
+| [0697-degree-of-an-array](https://github.com/op15082005light/leetcode/tree/master/0697-degree-of-an-array) |
 | [0704-binary-search](https://github.com/op15082005light/leetcode/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/op15082005light/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
@@ -78,6 +79,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/op15082005light/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/op15082005light/leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/op15082005light/leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0697-degree-of-an-array](https://github.com/op15082005light/leetcode/tree/master/0697-degree-of-an-array) |
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/op15082005light/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
