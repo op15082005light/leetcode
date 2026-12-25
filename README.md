@@ -59,6 +59,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/op15082005light/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/op15082005light/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/op15082005light/leetcode/tree/master/2319-check-if-matrix-is-x-matrix) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/op15082005light/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/op15082005light/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
@@ -83,6 +84,7 @@
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/op15082005light/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/op15082005light/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
 ## Math
 |  |
@@ -157,6 +159,7 @@
 | [1089-duplicate-zeros](https://github.com/op15082005light/leetcode/tree/master/1089-duplicate-zeros) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/op15082005light/leetcode/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/op15082005light/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2570-merge-two-2d-arrays-by-summing-values](https://github.com/op15082005light/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 ## Sorting
 |  |
 | ------- |
