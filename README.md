@@ -62,6 +62,7 @@
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/op15082005light/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/op15082005light/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/op15082005light/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -86,6 +87,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/op15082005light/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/op15082005light/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [3829-design-ride-sharing-system](https://github.com/op15082005light/leetcode/tree/master/3829-design-ride-sharing-system) |
+| [3842-toggle-light-bulbs](https://github.com/op15082005light/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -177,6 +179,7 @@
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/op15082005light/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/op15082005light/leetcode/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/op15082005light/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/op15082005light/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Geometry
 |  |
 | ------- |
@@ -438,6 +441,7 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/op15082005light/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/op15082005light/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/op15082005light/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3842-toggle-light-bulbs](https://github.com/op15082005light/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
