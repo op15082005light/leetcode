@@ -105,6 +105,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2614-prime-in-diagonal](https://github.com/op15082005light/leetcode/tree/master/2614-prime-in-diagonal) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/op15082005light/leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3894-traffic-signal-color](https://github.com/op15082005light/leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -123,6 +124,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/op15082005light/leetcode/tree/master/1941-check-if-all-characters-have-equal-number-of-occurrences) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/op15082005light/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/op15082005light/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
+| [3894-traffic-signal-color](https://github.com/op15082005light/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -442,6 +444,7 @@
 | [2243-calculate-digit-sum-of-a-string](https://github.com/op15082005light/leetcode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/op15082005light/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3842-toggle-light-bulbs](https://github.com/op15082005light/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/op15082005light/leetcode/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
