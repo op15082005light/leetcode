@@ -50,6 +50,7 @@
 | [0817-linked-list-components](https://github.com/op15082005light/leetcode/tree/master/0817-linked-list-components) |
 | [1089-duplicate-zeros](https://github.com/op15082005light/leetcode/tree/master/1089-duplicate-zeros) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/op15082005light/leetcode/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/op15082005light/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1539-kth-missing-positive-number](https://github.com/op15082005light/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1670-design-front-middle-back-queue](https://github.com/op15082005light/leetcode/tree/master/1670-design-front-middle-back-queue) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -136,6 +137,7 @@
 | [0145-binary-tree-postorder-traversal](https://github.com/op15082005light/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0225-implement-stack-using-queues](https://github.com/op15082005light/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/op15082005light/leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [1441-build-an-array-with-stack-operations](https://github.com/op15082005light/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/op15082005light/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/op15082005light/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/op15082005light/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -439,6 +441,7 @@
 | [0059-spiral-matrix-ii](https://github.com/op15082005light/leetcode/tree/master/0059-spiral-matrix-ii) |
 | [0258-add-digits](https://github.com/op15082005light/leetcode/tree/master/0258-add-digits) |
 | [0498-diagonal-traverse](https://github.com/op15082005light/leetcode/tree/master/0498-diagonal-traverse) |
+| [1441-build-an-array-with-stack-operations](https://github.com/op15082005light/leetcode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/op15082005light/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/op15082005light/leetcode/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/op15082005light/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
